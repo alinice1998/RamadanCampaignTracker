@@ -1,0 +1,196 @@
+{
+  "projects": [
+    {
+      "id": "cms-backend",
+      "owner": "Itqan-community",
+      "repo": "cms-backend",
+      "name": "نظام إدارة المحتوى القرآني - Backend",
+      "publisher": "عبد الوهاب الهندي",
+      "icon": "⚙️",
+      "category": "platform",
+      "order": 1
+    },
+    {
+      "id": "cms-frontend",
+      "owner": "Itqan-community",
+      "repo": "cms-frontend",
+      "name": "نظام إدارة المحتوى القرآني - Frontend",
+      "publisher": "عبد الوهاب الهندي",
+      "icon": "🎨",
+      "category": "platform",
+      "order": 1
+    },
+    {
+      "id": "mushaf-imad-swift",
+      "owner": "ibo2001",
+      "repo": "MushafImad",
+      "name": "حزمة مصحف عماد - سويفت",
+      "publisher": "إبراهيم قريقع",
+      "icon": "📱",
+      "category": "mushaf",
+      "order": 2
+    },
+    {
+      "id": "mushaf-imad-rn",
+      "owner": "adelpro",
+      "repo": "mushaf-imad-rn",
+      "name": "حزمة مصحف عماد - React Native",
+      "publisher": "عادل بن يحي",
+      "icon": "📱",
+      "category": "mushaf",
+      "order": 3
+    },
+    {
+      "id": "mushaf-imad-android",
+      "owner": "YahiaRagae",
+      "repo": "mushaf-imad-android",
+      "name": "حزمة مصحف عماد-كوتلن",
+      "publisher": "يحيى رجائي",
+      "icon": "📱",
+      "category": "mushaf",
+      "order": 4
+    },
+    {
+      "id": "mushaf-imad-flutter",
+      "owner": "Itqan-community",
+      "repo": "mushaf-imad-flutter",
+      "name": "حزمة مصحف عماد - Flutter",
+      "publisher": "إتقان",
+      "icon": "📱",
+      "category": "mushaf",
+      "order": 5
+    },
+    {
+      "id": "munajjam",
+      "owner": "Itqan-community",
+      "repo": "Munajjam",
+      "name": "منجم",
+      "publisher": "إتقان",
+      "icon": "🎯",
+      "category": "tools",
+      "order": 6
+    },
+    {
+      "id": "ratq",
+      "owner": "Itqan-community",
+      "repo": "RATQ",
+      "name": "رتق",
+      "publisher": "إتقان",
+      "icon": "🧵",
+      "category": "mushaf",
+      "order": 7
+    },
+    {
+      "id": "quran-search-engine",
+      "owner": "adelpro",
+      "repo": "quran-search-engine",
+      "name": "محرك البحث القرآني",
+      "publisher": "عادل بن يحي",
+      "icon": "🔍",
+      "category": "tools",
+      "order": 8
+    },
+    {
+      "id": "open-mushaf-native",
+      "owner": "adelpro",
+      "repo": "open-mushaf-native",
+      "name": "Open Mushaf Native",
+      "publisher": "عادل بن يحي",
+      "icon": "📖",
+      "category": "mushaf",
+      "order": 9
+    },
+    {
+      "id": "open-tarteel-tv",
+      "owner": "adelpro",
+      "repo": "open-tarteel-tv",
+      "name": "Open Tarteel TV",
+      "publisher": "عادل بن يحي",
+      "icon": "📺",
+      "category": "recitation",
+      "order": 10
+    },
+    {
+      "id": "open-tarteel",
+      "owner": "adelpro",
+      "repo": "open-tarteel",
+      "name": "Open Tarteel",
+      "publisher": "عادل بن يحي",
+      "icon": "🎙️",
+      "category": "recitation",
+      "order": 11
+    },
+    {
+      "id": "obsidian-quran-helper",
+      "owner": "AmmarCodes",
+      "repo": "obsidian-quran-helper-plugin",
+      "name": "إضافة المساعد القرآني لأوبسيديان",
+      "publisher": "عمار العقاد",
+      "icon": "💎",
+      "category": "tools",
+      "order": 12
+    },
+    {
+      "id": "monthly-quran",
+      "owner": "hadealahmad",
+      "repo": "MonthlyQuran",
+      "name": "Monthly Quran القرآن الشهري",
+      "publisher": "هادي الأحمد",
+      "icon": "📅",
+      "category": "personal",
+      "order": 13
+    },
+    {
+      "id": "wird-reminder",
+      "owner": "hadealahmad",
+      "repo": "WirdReminder",
+      "name": "WirdReminder",
+      "publisher": "هادي الأحمد",
+      "icon": "⏰",
+      "category": "personal",
+      "order": 14
+    },
+    {
+      "id": "quran-apps-directory",
+      "owner": "Itqan-community",
+      "repo": "quran-apps-directory",
+      "name": "دليل التطبيقات القرآنية",
+      "publisher": "إتقان",
+      "icon": "📚",
+      "category": "platform",
+      "order": 15
+    }
+  ],
+  "settings": {
+    "thresholdDate": "2026-01-30T00:00:00Z",
+    "perPage": 100,
+    "defaultSort": "order",
+    "defaultSortOrder": "asc"
+  },
+  "categories": {
+    "community": {
+      "name": "المجتمع",
+      "color": "#10b981"
+    },
+    "platform": {
+      "name": "المنصة",
+      "color": "#6366f1"
+    },
+    "mushaf": {
+      "name": "المصحف",
+      "color": "#f59e0b"
+    },
+    "tools": {
+      "name": "الأدوات",
+      "color": "#3b82f6"
+    },
+    "recitation": {
+      "name": "الترتيل",
+      "color": "#ec4899"
+    },
+    "personal": {
+      "name": "شخصي",
+      "color": "#8b5cf6"
+    }
+  }
+}
